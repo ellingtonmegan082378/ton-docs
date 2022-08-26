@@ -1,7 +1,6 @@
-# Overview
+# Glossary
 
-## How to integrate TON to your exchange?
 
-```
-// TODO write how to integrate TON
-```
+:::caution draft   
+This is a concept article. We're still looking for someone experienced to write it.
+:::
