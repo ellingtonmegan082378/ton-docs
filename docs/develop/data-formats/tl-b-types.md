@@ -1,4 +1,4 @@
-# TL-B Structures
+# TL-B Types
 :::caution advanced level
 This information is **very low-level** and could be hard to understand for newcomers.
 So feel free to read about it later.
@@ -10,6 +10,28 @@ In this section, complex and unconventional typed language binary (TL-B) structu
 <img alt="tlb structure" src="/docs/img/docs/tlb.drawio.svg" width={'100%'}/>
 
 
+## Either
+```tlb
+left$0 {X:Type} {Y:Type} value:X = Either X Y;
+right$1 {X:Type} {Y:Type} value:Y = Either X Y;
+```
+The Either type is used when one of two resulting types are possible. In this case, the type choice depends on the prefix bit shown. If the prefix bit is 0, the left type is serialized, while if the 1 prefix bit is used, the right one is serialized. 
+
+It is used, for example, when serializing messages, when the body is either part of the main cell or linked to another cell.
+
+## Maybe
+```tlb
+nothing$0 {X:Type} = Maybe X;
+just$1 {X:Type} value:X = Maybe X;
+```
+The Maybe type is used in conjunction with optional values. In these instances, if the first bit is 0, the value itself is not serialized (and is actually skipped), while if the value is 1, it is serialized.
+
+## Both
+```tlb
+pair$_ {X:Type} {Y:Type} first:X second:Y = Both X Y;
+```
+The Both type variation is used only in conjunction with normal pairs, whereby both types are serialized, one after the other, without conditions.
+
 ## Unary
 The Unary functional type is commonly used for dynamic sizing in structures such as [hml_short](https://github.com/ton-blockchain/ton/blob/master/crypto/block/block.tlb#L29).
 
@@ -19,48 +41,45 @@ Unary presents two main options:
 unary_zero$0 = Unary ~0;
 unary_succ$1 {n:#} x:(Unary ~n) = Unary ~(n + 1);
 ```
+### Unary serialization
 
 Generally, using the `unary_zero` variation is quite simple: if the first bit is 0, then the result of whole Unary deserialization is 0.
 
 That said, the `unary_succ` variation is more complex because it is loaded recursively and possesses a value of `~(n + 1)`. This means it sequentially calls itself until it reaches `unary_zero`. In other words, the desired value will be equal to the number of units in a row.
 
-For instance, let's analyze parsing the bitstring `1110`.
+For instance, let's analyze serialization of the bitstring `110`.
 
 The call chain will be as follows:
 ```tlb
-unary_succ$1 -> unary_succ$1 -> unary_succ$1 -> unary_zero$0
+unary_succ$1 -> unary_succ$1 -> unary_zero$0
 ```
 
-Once we reach `unary_zero`, the value is returned to the end of a serialized bitstring similarly to a recursive function call. 
+Once we reach `unary_zero`, the value is returned to the end of a serialized bitstring similarly to a recursive function call.
+
 Now, to understand the result more clearly, let's retrieve the return value path, which is displayed as follows:
 
-```0 -> ~(0 + 1) -> ~(1 + 1) -> ~(2 + 1) -> 3```
+```0 -> ~(0 + 1) -> ~(1 + 1) -> 2```, that means we serialized `110` in `Unary 2`.
 
-## Either
+### Unary deserialization
+
+Suppose we have `Foo` type:
 ```tlb
-left$0 {X:Type} {Y:Type} value:X = Either X Y;
-right$1 {X:Type} {Y:Type} value:Y = Either X Y;
+foo$_  u:(Unary 2) = Foo;
 ```
-The Either structure type is used when one of two resulting types are possible. In this case, the type choice depends on the prefix bit shown. If the prefix bit is 0, the left type is serialized, while if the 1 prefix bit is used, the right one is serialized. 
 
-It is used, for example, when serializing messages, when the body is either part of the main cell or linked to another cell.
+According said above, `Foo` will be deserialized into:
 
-## Maybe
+![TL-B example](/img/docs/data-formats/tl-b-docs-10.png?raw=true)
+
 ```tlb
-nothing$0 {X:Type} = Maybe X;
-just$1 {X:Type} value:X = Maybe X;
+foo u:(unary_succ x:(unary_succ x:(unnary_zero)))
 ```
-The Maybe structure type is used in conjunction with optional values. In these instances, if the first bit is 0, the value itself is not serialized (and is actually skipped), while if the value is 1, it is serialized.
 
-## Both
-```tlb
-pair$_ {X:Type} {Y:Type} first:X second:Y = Both X Y;
-```
-The Both structure type variation is used only in conjunction with normal pairs, whereby both types are serialized, one after the other, without conditions.
+
 
 ## Hashmap
 
-The Hashmap complex structure type is used for storing dict from the FunC smart contract code(`dict`).
+The Hashmap complex type is used for storing dict from the FunC smart contract code(`dict`).
 
 The following TL-B structures are used to serialize a Hashmap with a fixed key length:
 
