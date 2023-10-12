@@ -12,20 +12,20 @@
 
 	<style type="text/css">
 	<![CDATA[
-		.st1 {fill:url(#ptrn2-4);shape-rendering:crispEdges;stroke:#0c76ad;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75}
-		.st2 {fill:url(#ptrn8-8);shape-rendering:crispEdges;stroke:#0c76ad;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75}
-		.st3 {fill:url(#ptrn4-12);shape-rendering:crispEdges;stroke:#c05046;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75}
-		.st4 {fill:url(#ptrn4-19);shape-rendering:crispEdges;stroke:#ffc000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75}
+		.st1 {fill:url(#ptrn2-4);shape-rendering:crispEdges;stroke:#0c76ad;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.5}
+		.st2 {fill:url(#ptrn8-8);shape-rendering:crispEdges;stroke:#0c76ad;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.5}
+		.st3 {fill:url(#ptrn4-12);shape-rendering:crispEdges;stroke:#c05046;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.5}
+		.st4 {fill:url(#ptrn4-19);shape-rendering:crispEdges;stroke:#ffc000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.5}
 		.st5 {fill:url(#ptrn8-8);shape-rendering:crispEdges;stroke:#0c76ad;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
 		.st6 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75}
 		.st7 {stroke:#000000;stroke-dasharray:0,5.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75}
-		.st8 {fill:#ffffff;stroke:none;stroke-linecap:butt}
+		.st8 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:7.2}
 		.st9 {fill:#00b0f0;font-family:Calibri;font-size:1.00001em}
 		.st10 {font-size:1em}
 		.st11 {stroke:#000000;stroke-width:1.75}
 		.st12 {stroke:#262626;stroke-dasharray:0,5.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75}
-		.st13 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75}
-		.st14 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:7.2}
+		.st13 {fill:#ffffff;stroke:none;stroke-linecap:butt}
+		.st14 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75}
 		.st15 {fill:url(#ptrn4-12);shape-rendering:crispEdges;stroke:#c05046;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
 		.st16 {fill:url(#ptrn2-4);shape-rendering:crispEdges;stroke:#0c76ad;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
 		.st17 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
@@ -253,7 +253,7 @@
 			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
 			<v:textRect cx="18.8595" cy="398.147" width="60" height="22.4037"/>
 			<path d="M0 396.75 L14.61 396.75 L14.61 452.63 L74.58 452.63" class="st7"/>
-			<rect v:rectContext="textBkgnd" x="9.00983" y="390.947" width="19.6993" height="14.4001" class="st8"/>
+			<rect v:rectContext="textBkgnd" x="9.00983" y="390.947" width="19.6993" height="14.4001" class="st13"/>
 			<text x="9.01" y="401.75" class="st9" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>ID:3</text>		</g>
 		<g id="shape37-94" v:mID="37" v:groupContext="shape" v:layerMember="0" transform="translate(316.243,-190.252)">
 			<title>Dynamic connector.37</title>
@@ -269,8 +269,8 @@
 			<desc>ID:8</desc>
 			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
 			<v:textRect cx="47.8119" cy="389.662" width="60.01" height="29.6036"/>
-			<path d="M0 389.66 C23.91 389.66 71.72 389.66 95.62 389.66" class="st13"/>
-			<rect v:rectContext="textBkgnd" x="37.9622" y="378.862" width="19.6993" height="21.5999" class="st14"/>
+			<path d="M0 389.66 C23.91 389.66 71.72 389.66 95.62 389.66" class="st14"/>
+			<rect v:rectContext="textBkgnd" x="37.9622" y="378.862" width="19.6993" height="21.5999" class="st8"/>
 			<text x="37.96" y="395.06" class="st9" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>ID:<tspan
 						class="st10" v:langID="1049">8</tspan></text>		</g>
 		<g id="shape39-106" v:mID="39" v:groupContext="shape" v:layerMember="0" transform="translate(390.505,-249.938)">
@@ -278,8 +278,8 @@
 			<desc>ID:7</desc>
 			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
 			<v:textRect cx="46.8919" cy="389.662" width="60.01" height="29.6036"/>
-			<path d="M0 389.66 C23.45 389.66 70.34 389.66 93.78 389.66" class="st13"/>
-			<rect v:rectContext="textBkgnd" x="37.0422" y="378.862" width="19.6993" height="21.5999" class="st14"/>
+			<path d="M0 389.66 C23.45 389.66 70.34 389.66 93.78 389.66" class="st14"/>
+			<rect v:rectContext="textBkgnd" x="37.0422" y="378.862" width="19.6993" height="21.5999" class="st13"/>
 			<text x="37.04" y="395.06" class="st9" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>ID:<tspan
 						class="st10" v:langID="1049">7</tspan></text>		</g>
 		<g id="shape40-112" v:mID="40" v:groupContext="shape" v:layerMember="0" transform="translate(390.505,-285.243)">
@@ -287,8 +287,8 @@
 			<desc>ID:6</desc>
 			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
 			<v:textRect cx="47.6275" cy="388.911" width="60.01" height="29.6036"/>
-			<path d="M0 389.66 C23.45 389.66 70.34 389.66 93.78 389.66" class="st13"/>
-			<rect v:rectContext="textBkgnd" x="37.7778" y="378.111" width="19.6993" height="21.5999" class="st14"/>
+			<path d="M0 389.66 C23.45 389.66 70.34 389.66 93.78 389.66" class="st14"/>
+			<rect v:rectContext="textBkgnd" x="37.7778" y="378.111" width="19.6993" height="21.5999" class="st8"/>
 			<text x="37.78" y="394.31" class="st9" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>ID:<tspan
 						class="st10" v:langID="1049">6</tspan></text>		</g>
 		<g id="shape41-118" v:mID="41" v:groupContext="shape" v:layerMember="0" transform="translate(390.505,-320.548)">
@@ -296,8 +296,8 @@
 			<desc>ID:5</desc>
 			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
 			<v:textRect cx="45.9267" cy="387.365" width="60.01" height="29.6036"/>
-			<path d="M0 389.66 C22.99 389.66 68.96 389.66 91.94 389.66" class="st13"/>
-			<rect v:rectContext="textBkgnd" x="36.077" y="376.565" width="19.6993" height="21.5999" class="st14"/>
+			<path d="M0 389.66 C22.99 389.66 68.96 389.66 91.94 389.66" class="st14"/>
+			<rect v:rectContext="textBkgnd" x="36.077" y="376.565" width="19.6993" height="21.5999" class="st8"/>
 			<text x="36.08" y="392.77" class="st9" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>ID:<tspan
 						class="st10" v:langID="1049">5</tspan></text>		</g>
 		<g id="shape42-124" v:mID="42" v:groupContext="shape" v:layerMember="0" transform="translate(390.505,-355.852)">
@@ -305,8 +305,8 @@
 			<desc>ID:4</desc>
 			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
 			<v:textRect cx="46.2101" cy="388.654" width="60.01" height="29.6036"/>
-			<path d="M0 389.66 C22.99 389.66 68.96 389.66 91.94 389.66" class="st13"/>
-			<rect v:rectContext="textBkgnd" x="36.3604" y="377.854" width="19.6993" height="21.5999" class="st14"/>
+			<path d="M0 389.66 C22.99 389.66 68.96 389.66 91.94 389.66" class="st14"/>
+			<rect v:rectContext="textBkgnd" x="36.3604" y="377.854" width="19.6993" height="21.5999" class="st8"/>
 			<text x="36.36" y="394.05" class="st9" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>ID:<tspan
 						class="st10" v:langID="1049">4</tspan></text>		</g>
 		<g id="shape43-130" v:mID="43" v:groupContext="shape" v:layerMember="0;1" transform="translate(134.826,-82.6234)">
