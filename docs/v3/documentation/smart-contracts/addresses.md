@@ -80,7 +80,7 @@ Provided below, is an example of a raw smart contract address using a  workchain
 Notice the `-1` at the start of the address string, which denotes a _workchain_id_ that belongs to the Masterchain.
 
 :::note
-Uppercase letters (such as 'A', ‘B’, ‘C’, ‘D’ etc.) may be used in address strings instead of their lowercase counterparts (such as 'a', ‘b’, ’c’ 'd' etc.).
+Uppercase letters (such as 'A', 'B', 'C', 'D' etc.) may be used in address strings instead of their lowercase counterparts (such as 'a', 'b', 'c', 'd' etc.).
 :::
 
 #### Issues With Raw Addresses
